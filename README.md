@@ -1,17 +1,32 @@
-# React + Vite
+# 🌿 Unspoken
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**A safe space where feelings don’t need words**
 
-Currently, two official plugins are available:
+Unspoken is a privacy-first mental wellness web app that helps users express emotions without pressure. Designed for people who find it hard to trust or use words, the app supports expression through mood selection, images, and empathetic conversation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Track
 
-## React Compiler
+**Tech for Empathy**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Key Features
 
-## Expanding the ESLint configuration
+* Silent & Expressive emotional spaces
+* Visual mood slider
+* Image-based emotional expression
+* Human-like, rule-based chatbot
+* Guided reflection prompts
+* No external AI APIs (privacy-focused)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# Unspoken" 
+### Tech Stack
+
+React + Vite, CSS, rule-based emotion logic
+
+### What We Learned
+
+Empathy comes from thoughtful design and trust-building, not just advanced AI.
+
+### What’s Next
+
+Voice expression, drawing tools, better emotion mapping, and optional peer support.
+
+
